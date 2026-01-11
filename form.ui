@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>main</class>
+ <widget class="QMainWindow" name="main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu_Aplikasi">
+    <property name="title">
+     <string>Menu Aplikasi</string>
+    </property>
+    <addaction name="actionBibit"/>
+    <addaction name="actionKelompok"/>
+    <addaction name="actionDesa"/>
+    <addaction name="actionProposal"/>
+    <addaction name="actionStaff"/>
+    <addaction name="actionBibitMasuk"/>
+    <addaction name="actionTransaksi"/>
+   </widget>
+   <addaction name="menuMenu_Aplikasi"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionBibit">
+   <property name="text">
+    <string>Bibit</string>
+   </property>
+  </action>
+  <action name="actionKelompok">
+   <property name="text">
+    <string>Data Kelompok</string>
+   </property>
+  </action>
+  <action name="actionDesa">
+   <property name="text">
+    <string>Data Desa</string>
+   </property>
+  </action>
+  <action name="actionProposal">
+   <property name="text">
+    <string>Data Jenis Proposal</string>
+   </property>
+  </action>
+  <action name="actionStaff">
+   <property name="text">
+    <string>Data Staff</string>
+   </property>
+  </action>
+  <action name="actionBibitMasuk">
+   <property name="text">
+    <string>Proses Bibit Masuk</string>
+   </property>
+  </action>
+  <action name="actionTransaksi">
+   <property name="text">
+    <string>Proses Transaksi</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
